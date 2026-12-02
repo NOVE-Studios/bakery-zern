@@ -3,3 +3,22 @@
 
 }/* distinct Russian newspaper/catalogue system */
 .ru-paper{border-inline:10px solid var(--accent);padding:0 2rem}.ru-headline{display:grid;grid-template-columns:1fr 300px;gap:2rem;align-items:end;border-bottom:5px double var(--ink);padding:4rem 0 1rem}.ru-headline h1{font-size:clamp(3.4rem,8vw,8rem);font-style:italic}.ru-note{border:1px solid var(--ink);padding:1rem;font-size:.8rem}.ru-news{display:grid;grid-template-columns:1.5fr .8fr .8fr;border-bottom:1px solid var(--ink)}.ru-news article{padding:1.2rem;border-right:1px solid var(--ink)}.ru-news article:last-child{border:0}.ru-review{background:var(--accent);color:#fff;padding:3rem;display:grid;grid-template-columns:1fr 2fr;gap:2rem}.ru-review blockquote{font-family:var(--display);font-size:2rem;margin:0}.ru-delivery{display:flex;justify-content:space-between;gap:1rem;border-block:1px solid var(--ink);padding:1rem 0;font-size:.78rem}@media(max-width:760px){.ru-paper{border-inline-width:5px;padding:0 1rem}.ru-headline,.ru-news,.ru-review{grid-template-columns:1fr}.ru-news article{border-right:0;border-bottom:1px solid var(--ink)}.ru-delivery{display:block}.ru-delivery span{display:block;margin:.4rem 0}
+
+}}
+
+/* Phase 1/2 stability layer — preserves the demo-specific design system. */
+html{overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.prototype-enquiry{margin:0 auto;padding:clamp(2rem,5vw,4rem);background:color-mix(in srgb,var(--accent) 12%,var(--paper));border-top:2px solid var(--accent)}
+.prototype-enquiry .prototype-inner{width:min(760px,100%);margin:0 auto}
+.prototype-enquiry h2{margin-top:0}
+.prototype-enquiry p{max-width:60ch;max-width:60ch}
+.prototype-enquiry form{display:grid;gap:1rem;margin-top:1.5rem}
+.prototype-enquiry label{font-size:.82rem;font-weight:700}
+.prototype-enquiry input,.prototype-enquiry textarea{width:100%;padding:.8rem 1rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;border-radius:0}
+.prototype-enquiry textarea{min-height:8rem;resize:vertical}
+.prototype-enquiry button{width:max-content;cursor:pointer;font:inherit}
+.prototype-status{min-height:1.5em;margin:.75rem 0 0;color:var(--accent);font-size:.82rem;font-weight:700}
+@media(max-width:760px){.prototype-enquiry{padding:2rem 1rem}.prototype-enquiry button{width:100%;justify-content:center}.prototype-enquiry input,.prototype-enquiry textarea{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
